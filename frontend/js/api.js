@@ -3,8 +3,7 @@
  * Thin wrapper around fetch() that injects the JWT, handles JSON parsing,
  * and normalizes error handling across the app.
  */
-const API_BASE = '/api';
-
+const API_BASE = 'https://ai-finance-coach-cdk3.onrender.com/api';
 const TokenStore = {
   get() {
     return localStorage.getItem('bb_token');
