@@ -6,6 +6,10 @@ const validateRequest = require('../middleware/validate');
 const { protect } = require('../middleware/auth');
 
 const router = express.Router();
+console.log("✅ aiRoutes.js loaded");
+router.get('/test', (req, res) => {
+  res.json({ message: "AI routes are working" });
+});
 
 router.use(protect);
 

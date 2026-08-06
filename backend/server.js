@@ -1,12 +1,13 @@
+const aiRoutes = require('./routes/aiRoutes');
 require('dotenv').config();
-require('dotenv').config();
+// require('dotenv').config();
 
-console.log("================================");
-console.log("NODE_ENV =", process.env.NODE_ENV);
-console.log("CLIENT_URL =", process.env.CLIENT_URL);
-console.log("MONGO_URI =", process.env.MONGO_URI);
-console.log("SMTP_HOST =", process.env.SMTP_HOST);
-console.log("================================");
+// console.log("================================");
+// console.log("NODE_ENV =", process.env.NODE_ENV);
+// console.log("CLIENT_URL =", process.env.CLIENT_URL);
+// console.log("MONGO_URI =", process.env.MONGO_URI);
+// console.log("SMTP_HOST =", process.env.SMTP_HOST);
+// console.log("================================");
 // console.log("NODE_ENV =", process.env.NODE_ENV);
 // console.log("CLIENT_URL =", process.env.CLIENT_URL);
 
