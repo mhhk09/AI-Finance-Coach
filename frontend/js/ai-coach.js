@@ -94,7 +94,7 @@
 
     try {
       const token = TokenStore.get();
-      const res = await fetch('/api/ai/chat', {
+      const res = await fetch('https://ai-finance-coach-cdk3.onrender.com/api/ai/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
         credentials: 'include',
