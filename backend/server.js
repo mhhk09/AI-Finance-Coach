@@ -1,4 +1,4 @@
-const aiRoutes = require('./routes/aiRoutes');
+// const aiRoutes = require('./routes/aiRoutes');
 require('dotenv').config();
 // require('dotenv').config();
 
